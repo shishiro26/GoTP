@@ -1,0 +1,3 @@
+1. `go run main.go`
+2.  curl http://localhost:8080
+   
